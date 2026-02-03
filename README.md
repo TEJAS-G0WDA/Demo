@@ -399,6 +399,8 @@ kanoonu-ai/
 
 > **🔴 Important**: The `model/gemma2-indian-law/` directory is **NOT included** in the repository. Follow [Step 4 of Backend Setup](#2️⃣-backend-setup) to download the AI model.
 
+---
+
 ## 💡 Usage Guide
 
 ### 👤 For Users:
@@ -650,16 +652,6 @@ npm install
 ---
 
 
-
-
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
----
-
-
 ## 📞 Support & Documentation
 
 | Resource | Description |
@@ -668,7 +660,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 | 🔧 [BACKEND_START_GUIDE.md](BACKEND_START_GUIDE.md) | Backend troubleshooting & setup |
 | ⚛️ [FRONTEND_START_GUIDE.md](FRONTEND_START_GUIDE.md) | Frontend setup & development |
 | 📋 [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md) | Detailed installation guide |
-| 🐛 [Issues](https://github.com/your-username/kanoonu-ai/issues) | Report bugs & request features |
 
 ---
 
